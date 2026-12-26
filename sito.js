@@ -58,6 +58,8 @@ function passo(el,v,min,max,cambia){el.innerHTML=`<button type="button" aria-lab
 
 const calmo=matchMedia('(prefers-reduced-motion:reduce)');
 /* Da qui in poi: pagine con l'apertura video (home e case) */
+/* Menu' del telefono: si apre sotto i tre trattini e si chiude quando scegli una voce */
+const voci=$('.voci');voci.addEventListener('beforetoggle',()=>voci.style.top=$('.tre').getBoundingClientRect().bottom+scrollY+'px');voci.onclick=e=>{if(e.target.closest('a')&&voci.hidePopover)voci.hidePopover()};
 if($('.apre')){
 let id=QUI,dal='',al='',ospiti=2;
 /* L'arco si apre dal rettangolo "da" fino a coprire tutto "el" */
