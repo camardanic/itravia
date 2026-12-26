@@ -1,0 +1,2 @@
+.solo-tel{display:none;margin:0;padding:12px 16px;background:var(--sabbia);font-size:16px}.solo-tel a{display:inline-block;padding:6px 0}
+@media(max-width:860px){.posta:not(.aperta) .solo-tel{display:block}}
