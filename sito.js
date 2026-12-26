@@ -80,7 +80,8 @@ const avviso=t=>$('#avviso').textContent=t;
 if(!QUI){ /* Home: le due porte cambiano la scena */
   const base={id:'valle',meta:$('#meta').textContent,riga:$('#riga').textContent};
   var vaiA=k=>{
-    const s=casa(k)||base;id=k;$('#casa').value=k;$('#meta').textContent=s.meta;$('#riga').textContent=s.riga;$$('.porta').forEach(p=>p.setAttribute('aria-pressed',p.dataset.porta==k));
+    const s=casa(k)||base;id=k;$('#casa').value=k;if(stretto.matches)return; /* su telefono la scena resta sulla valle */
+    $('#meta').textContent=s.meta;$('#riga').textContent=s.riga;$$('.porta').forEach(p=>p.setAttribute('aria-pressed',p.dataset.porta==k));
     if(scene.lastElementChild.dataset.s==s.id)return;
     const n=k?document.createElement('div'):prima.cloneNode(true);
     if(k){n.dataset.s=k;n.innerHTML=`<img src="${R}img/apre-${k}${stretto.matches?'-tel':''}.webp" alt="">`}
