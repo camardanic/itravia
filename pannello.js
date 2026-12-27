@@ -2,6 +2,8 @@
 const avviso=document.querySelector('#novita'),titolo=document.title;
 if(avviso)setInterval(async()=>{try{const r=await fetch('pannello.php?novita=1');if(!r.ok)return;
   if(await r.json()>+avviso.dataset.ultima&&avviso.hidden){avviso.hidden=false;document.title='(!) '+titolo}}catch{}},10000);
+/* Numero delle prenotazioni da decidere sull'icona dell'app */
+if(document.querySelector('.barra-p'))navigator.setAppBadge?.(parseInt(document.querySelector('.barra-p nav b')?.textContent)||0).catch(()=>{});
 /* Regole della password, spuntate mentre si scrive */
 const una=document.querySelector('#una');
 if(una){una.oninput=()=>document.querySelectorAll('#regole li').forEach(l=>l.classList.toggle('si',RegExp(l.dataset.r,'u').test(una.value)));

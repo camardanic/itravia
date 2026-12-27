@@ -1,0 +1,23 @@
+{
+ "id": "pannello",
+ "name": "Itravia, gestione prenotazioni",
+ "short_name": "Itravia",
+ "lang": "it",
+ "start_url": "index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#06284a",
+ "theme_color": "#06284a",
+ "icons": [
+  {
+   "src": "../img/icona-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "../img/icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
